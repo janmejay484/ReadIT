@@ -1,0 +1,177 @@
+.wrap {
+  display: grid;
+  gap: 20px;
+  padding: 12px;
+}
+
+  /* -------------------------
+     THEME TOKENS (scoped by data-* set in App.jsx)
+     ------------------------- */
+  :root,
+  [data-theme="light"] {
+    --text: #0f1222;
+    --muted: #6b7280;
+    --card-bg: #ffffff;
+    --surface-1: #f3f4f6;
+    --surface-2: #eeeeef;
+    --input-bg: #f5f6f8;
+    --input-border: rgba(15, 18, 34, 0.12);
+    --shadow: 0 10px 30px rgba(15, 18, 34, 0.08);
+  }
+  
+  [data-theme="dark"] {
+    --text: #e6e7eb;
+    --muted: #a2a8b3;
+    --card-bg: #0b0e16;    /* container background */
+    --surface-1: #0b0e16;  /* page background */
+    --surface-2: #11151f;  /* cards */
+    --input-bg: #0e1320;   /* textarea / inputs */
+    --input-border: rgba(230, 231, 235, 0.18);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  }
+  
+  [data-contrast="high"] {
+    --input-border: currentColor; /* crisp edges */
+  }
+
+/* Generic card look */
+  .card {
+    border-radius: 16px !important;
+    padding: 12px;
+    background: var(--surface-2) !important;
+    box-shadow: var(--shadow) !important;
+    border: 1px solid var(--input-border) !important;
+    color: var(--text);
+  }
+
+/* Header text */
+.h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+
+}
+
+.cardHeader {
+  padding: 4px 4px 10px 4px;
+}
+
+/* Large textarea */
+.textarea {
+  width: 100%;
+  min-height: 220px;
+  resize: vertical;
+  border: 1px solid var(--input-border);
+  outline: none;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--input-bg);
+  color: var(--text);
+  font: 400 14px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+.textarea::placeholder { color: var(--muted); }
+/* Footer actions under textarea */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 4px 4px;
+}
+.footerSpacer {
+  flex: 1;
+}
+
+/* Section headline ("Voice Settings") */
+.sectionTitle {
+  font-weight: 600;
+  font-size: 18px;
+  padding: 8px 4px 6px;
+  color: var(--text)
+}
+
+/* Settings row: Voice / Speed / Pitch */
+.settingsRow {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  padding: 8px 4px 12px;
+}
+.voiceControl {
+  min-width: 260px;
+}
+.sliderCol {
+  display: grid;
+  align-content: center;
+}
+.sliderLabel {
+  font-size: 13px;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+/* Controls bar */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 16px !important;
+  background: var(--surface-2) !important;
+    border: 1px solid var(--input-border) !important;
+    color: var(--text);
+}
+
+.controlsLeft {
+  display: flex;
+  gap: 10px;
+}
+
+/* Slim divider between play group and favorite button */
+.vDivider {
+  margin: 0 8px !important;
+  opacity: 0.2 !important;
+}
+
+/* Accent for Play button like your screenshot (deep navy) */
+.playBtn {
+  background: #0f1222 !important;
+  color: #fff !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .settingsRow {
+    grid-template-columns: 1fr;
+  }
+  .voiceControl {
+    min-width: 100%;
+  }
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .controlsLeft {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+  
+  /* ---------- MUI component dark/HC adjustments ---------- */
+  /* Select / OutlinedInput */
+  [data-theme] .MuiOutlinedInput-root {
+    background: var(--input-bg);
+    color: var(--text);
+  }
+  [data-theme] .MuiOutlinedInput-root fieldset {
+    border-color: var(--input-border) !important;
+  }
+  [data-theme] .MuiInputLabel-root {
+    color: var(--muted) !important;
+  }
+  /* Sliders */
+  [data-theme] .MuiSlider-rail { opacity: 0.35; }
+  [data-theme] .MuiSlider-track { opacity: 0.9; }
+  [data-contrast="high"] .MuiSlider-thumb { outline: 2px solid currentColor; }

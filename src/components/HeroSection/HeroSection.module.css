@@ -1,0 +1,70 @@
+/* Uses the same CSS tokens you already set via data-theme/data-contrast */
+.hero {
+  position: relative;
+  border-radius: 24px;
+  padding: 28px 20px 34px;
+  background:
+    radial-gradient(1200px 220px at 50% -10%, rgba(59,130,246,.25), transparent),
+    linear-gradient(180deg, var(--surface-2), var(--surface-2));
+  border: 1px solid var(--input-border);
+  box-shadow: var(--shadow);
+}
+
+.heroInner {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.heroPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid var(--input-border);
+  color: var(--text);
+}
+
+.heroPillIcon { opacity: .9; vertical-align: -2px; }
+
+.heroTitle {
+  margin: 10px 0 6px;
+  font-size: clamp(24px, 5vw, 42px);
+  line-height: 1.15;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: .2px;
+}
+
+.heroSubtitle {
+  margin: 6px 0 16px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.heroSubtitle code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  background: rgba(0,0,0,.06);
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: var(--text);
+}
+
+.heroActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary {
+  background: #0f1222 !important;
+  color: #fff !important;
+}
+
+/* High contrast tweaks */
+[data-contrast="high"] .hero {
+  outline: 2px solid currentColor;
+  outline-offset: 0;
+}

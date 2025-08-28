@@ -1,0 +1,219 @@
+/* Root tokens (header-scoped via data attributes) */
+:root {
+  --hdr-bg: #ffffff;
+  --hdr-fg: #0f1222;
+  --hdr-subtle: #6b7280;
+--hdr-outline: rgba(15, 18, 34, 0.06);
+  --hdr-chip-bg: rgba(15, 18, 34, 0.06);
+  --hdr-primary: #0f1222;
+ --hdr-focus: 2px solid #0f62fe;
+}
+
+.wrapper {
+  background: transparent;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--hdr-bg);
+  color: var(--hdr-fg);
+  border-bottom: 1px solid var(--hdr-outline);
+}
+
+/* THEME: dark */
+.toolbar[data-theme="dark"] {
+  --hdr-bg: #0b0e16;          /* app bar/backdrop */
+  --hdr-fg: #e6e7eb;          /* primary text */
+  --hdr-subtle: #a2a8b3;      /* secondary text */
+  --hdr-outline: rgba(230, 231, 235, 0.10);
+  --hdr-chip-bg: rgba(230, 231, 235, 0.10);
+  --hdr-primary: #e6e7eb;     /* icon tile */
+}
+
+ /* HIGH CONTRAST overlay (AA  with visible edges) */
+ .toolbar[data-contrast="high"],
+ .drawerPaper[data-contrast="high"] {
+   --hdr-outline: currentColor;
+   --hdr-chip-bg: transparent;
+ }
+ .toolbar[data-contrast="high"] .navBtn,
+ .drawerPaper[data-contrast="high"] .drawerBtn {
+   outline: var(--hdr-focus);
+   outline-offset: 2px;
+ }
+ .toolbar[data-contrast="high"] .logo {
+   box-shadow: none;
+   border: 2px solid currentColor;
+ }
+
+/* Brand (left) */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--hdr-primary);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--hdr-subtle);
+}
+
+/* Nav (center) */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navBtn {
+  text-transform: none !important;
+  border-radius: 12px !important;
+  padding: 6px 14px !important;
+  font-weight: 600 !important;
+  background: transparent !important;
+  color: var(--hdr-fg) !important;
+  border: 1px solid transparent !important;
+}
+
+.navActive {
+  background: var(--hdr-chip-bg) !important;
+ border-color: var(--hdr-outline) !important;
+}
+
+/* Right controls */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iconBtn {
+  border-radius: 10px !important;
+}
+
+.appearance {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background: var(--hdr-chip-bg);
+}
+
+.appearanceDense {
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  background: transparent;
+  padding: 0;
+}
+
+.switchGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.switchTitle {
+  font-size: 12px;
+  color: var(--hdr-subtle);
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.inlineSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: var(--hdr-chip-bg);
+}
+
+.inlineIcon {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Mobile */
+.menuBtn {
+  color: var(--hdr-fg) !important;
+}
+
+.drawerPaper {
+  width: min(88vw, 360px);
+  background: var(--hdr-bg) !important;
+  color: var(--hdr-fg) !important;
+  border-left: 1px solid var(--hdr-outline) !important;
+  outline: none;
+}
+
+.drawerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.drawerBrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.drawerBody {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 12px;
+}
+
+.drawerNav {
+  display: grid;
+  gap: 8px;
+}
+
+.drawerBtn {
+  justify-content: flex-start !important;
+  text-transform: none !important;
+  border-radius: 12px !important;
+  padding: 10px 12px !important;
+}
+
+.drawerBtnActive {
+  background: var(--hdr-chip-bg) !important;
+}
