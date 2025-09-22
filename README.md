@@ -28,11 +28,12 @@ ReadIt supports voice, speed, and pitch controls, **offline voice commands** (no
 
 ## 🖼️ Screenshots
 
-> Replace with your images (e.g., `/screenshots/hero.png`, `/screenshots/controls.png`)
+<img width="1896" height="866" alt="image" src="https://github.com/user-attachments/assets/eae41ce1-9268-4dc9-88ca-1d28aa00b81a" />
+<img width="1898" height="870" alt="image" src="https://github.com/user-attachments/assets/631d9556-9ce6-4408-8fc4-f5c219f42302" />
+<img width="1899" height="866" alt="image" src="https://github.com/user-attachments/assets/1ecf0f4e-c152-4323-a971-603a627307bb" />
+<img width="337" height="758" alt="image" src="https://github.com/user-attachments/assets/935c1f96-b624-4a80-9459-b840f990660e" />
+<img width="337" height="753" alt="image" src="https://github.com/user-attachments/assets/8046c30e-7bbe-4ccc-91ec-38ace31118c6" />
 
-| Hero & Header | Voice Commands | Controls & Favorites |
-|---|---|---|
-| ![Hero](screenshots/hero.png) | ![Voice](screenshots/voice-commands.png) | ![Controls](screenshots/controls.png) |
 
 ---
 
